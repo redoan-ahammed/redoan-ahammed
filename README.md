@@ -14,7 +14,7 @@ Bangladeshi Web Developer, Blogger & Musical Artist, and Android App Developer s
 
 ## Projects
 - [CLros Phone](https://github.com/sioxsocial02-dot/clros-phone) — Fast Android SIP Softphone & VoIP Dialer (Linphone SDK, G.729, multi-account SIP calling)
-- [Mess Manager Android](https://github.com/sioxsocial02-dot/mess-manager-android) — Meal, Bazaar & Mess Expense Manager (মেস ম্যানেজার, meal rate calculator, PDF monthly report)
+- [Mess Manager Android](https://github.com/sioxsocial02-dot/mess-manager-android) — Meal, Bazaar & Mess Expense Manager (meal rate calculator, PDF monthly report)
 
 ## Education
 - B.Sc in Zoology, National University
